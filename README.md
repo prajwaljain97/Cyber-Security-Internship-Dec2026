@@ -1,7 +1,17 @@
 # Cyber-Security-Internship-Dec2026
 Cyber Security Internship Task (11 Dec 2026 - 15jan 2027)
 
+### Week 1: Cybersecurity Foundations & Internship Kickoff
+- **Deliverable:** `[Week1_Deliverable.docx](https://github.com/prajwaljain97/Cyber-Security-Internship-Dec2026/blob/main/Week1_Deliverable.docx)` 
+- **Program:** YuvaIntern Cyber Security Internship (affiliated with Henry Harvin, Dec 2026 – Jan 2027).
+- **Highlights:** Initial environment setup, baseline security concepts, and foundational documentation for the internship track.
 
+
+
+### Week 2: Incident Response Simulation & Reporting
+- **Deliverable:** `[Week2_Incident_Response_Report.docx](https://github.com/prajwaljain97/Cyber-Security-Internship-Dec2026/blob/main/Week2_Incident_Response_Report.docx)` 
+- **Case Study:** PaySafe Digital Services (~180 employees) — AiTM phishing, stolen session tokens, and unauthorized email forwarding simulation.
+- **Highlights:** Detection timeline, containment steps, evidence notes, and lessons learned feeding into Week 3 policies (`POL-IAM-01`, `POL-MSG-02`, `POL-IR-03`).
 
 ### Week 3 — Security Policy Framework & Revision Plan
 - **Deliverable:** [`Week3_Security_Policy_and_Revision_Plan.docx`](https://github.com/prajwaljain97/Cyber-Security-Internship-Dec2026/blob/main/Week3_Security_Policy_and_Revision_Plan.docx)
